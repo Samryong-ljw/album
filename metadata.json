@@ -1,0 +1,6 @@
+{
+  "name": "모노그래프 사진 앨범",
+  "description": "사진 여러 장을 올려 한 쪽씩 넘겨보고 제목과 설명을 기록해 PDF로 저장하는 단일 파일 사진 앨범 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
